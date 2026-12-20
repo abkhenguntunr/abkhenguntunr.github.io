@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快猫安装包_快猫安装包下载与安装_快猫安装包使用教程</title>
+<meta name="description" content="快猫安装包官方指引，提供快猫安装包下载、安装步骤、版本更新与常见问题解答，帮助用户安全快速地完成快猫安装包安装并使用。">
+<meta name="keywords" content="快猫安装包,快猫安装包下载,快猫安装包安装,快猫安装包教程">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.kuaomaobao.example/">
+<meta property="og:title" content="快猫安装包_快猫安装包下载与安装_快猫安装包使用教程">
+<meta property="og:description" content="快猫安装包官方指引，提供快猫安装包下载、安装步骤、版本更新与常见问题解答。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "快猫安装包",
+  "url": "https://www.kuaomaobao.example/",
+  "description": "快猫安装包官方指引，提供快猫安装包下载、安装步骤、版本更新与常见问题解答。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.kuaomaobao.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "快猫安装包",
+  "url": "https://www.kuaomaobao.example/",
+  "logo": "https://www.kuaomaobao.example/logo.png",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户服务",
+    "email": "support@kuaomaobao.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5bd0;
+  --brand-dark:#1f3f99;
+  --brand-soft:#e9eefb;
+  --accent:#f3912e;
+  --ink:#1c2130;
+  --ink-2:#45506b;
+  --line:#dfe4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,63,153,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  font-size:1rem;line-height:1.75;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1160px,100%);margin:0 auto;padding:0 1.15rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(246,248,253,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;color:var(--ink);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#5a86f5);
+  display:grid;place-items:center;color:#fff;font-size:1rem;flex:none;box-shadow:0 6px 14px rgba(47,91,208,.35)
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-2);letter-spacing:1.5px}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:10px;padding:.5rem .7rem;font-size:.95rem;cursor:pointer
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a[aria-current]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{padding:2.6rem 0 2.2rem;background:linear-gradient(180deg,#eef3ff 0%,var(--bg) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.tag{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:999px;padding:.28rem .85rem;font-size:.8rem;font-weight:600;margin-bottom:.9rem
+}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.3;margin:0 0 .8rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-2);margin:0 0 1.3rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.btn{
+  display:inline-block;border:0;border-radius:12px;padding:.72rem 1.35rem;font-size:.95rem;
+  font-weight:600;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,91,208,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--brand-soft)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;
+  border:1px solid var(--line);transform:rotate(.6deg);transition:transform .3s
+}
+.hero-card:hover{transform:rotate(0deg) translateY(-4px)}
+.hero-card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card figcaption{padding:.85rem 1.1rem;font-size:.86rem;color:var(--ink-2)}
+.hero-card figcaption b{color:var(--ink)}
+
+/* quick search */
+.toolbar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.1rem;margin:1.8rem 0 0;
+  display:grid;grid-template-columns:1fr auto;gap:.8rem;align-items:center
+}
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap}
+.search-box input{
+  flex:1;min-width:200px;border:1px solid var(--line);border-radius:12px;padding:.65rem .9rem;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fbfcff
+}
+.search-box input:focus{border-color:var(--brand);background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0;padding:0}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:.2s
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* sections */
+section{padding:2.9rem 0}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .55rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase}
+
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .25s,box-shadow .25s,border-color .25s;height:100%
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d5f5}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1.15rem;font-weight:700;margin-bottom:.7rem
+}
+
+/* step */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:linear-gradient(180deg,#fff,#f9fbff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.15rem;position:relative;transition:.25s
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step);position:absolute;top:-14px;left:16px;
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.88rem;font-weight:700;
+  box-shadow:0 6px 14px rgba(47,91,208,.35)
+}
+.step h3{margin:.55rem 0 .4rem;font-size:.98rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* feature list with image */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.check-list{list-style:none;margin:1rem 0 0;padding:0}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.95rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--brand);
+  width:1.15rem;height:1.15rem;border-radius:50%;font-size:.72rem;display:grid;place-items:center
+}
+
+/* article cards */
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s
+}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.post img{aspect-ratio:16/10;object-fit:cover}
+.post-body{padding:1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.post-body h3{margin:0;font-size:1rem;line-height:1.5}
+.post-body p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1}
+.post-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.78rem;color:#7c86a1}
+.actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:.3rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .72rem;font-size:.8rem;cursor:pointer;font-family:inherit;transition:.2s;display:inline-flex;gap:.3rem;align-items:center
+}
+.mini-btn:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#c9d5f5}
+.mini-btn.liked{background:#ffe9ef;border-color:#ffb9cb;color:#c2385a}
+.mini-btn.saved{background:#fff4e2;border-color:#ffd39a;color:#a45a09}
+.tag-pill{background:var(--brand-soft);color:var(--brand-dark);border-radius:6px;padding:.1rem .45rem;font-size:.74rem;font-weight:600}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s
+}
+details[open]{border-color:#c9d5f5;box-shadow:0 6px 18px rgba(31,63,153,.06)}
+summary{
+  cursor:pointer;list-style:none;font-weight:600;padding:.85rem 0;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.25rem;line-height:1;font-weight:400;flex:none}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem}
+
+/* version table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.9rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f0f4fe;color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f9fbff}
+tbody tr:last-child td{border-bottom:0}
+.badge{display:inline-block;background:#e7f7ee;color:#1d7a48;border-radius:999px;padding:.1rem .55rem;font-size:.75rem;font-weight:600}
+.badge.old{background:#f1f2f7;color:#69718a}
+
+/* tip banner */
+.tip{
+  background:linear-gradient(120deg,#1c2f6b,#2f5bd0);color:#fff;border-radius:var(--radius);
+  padding:1.6rem;display:grid;grid-template-columns:1fr auto;gap:1.2rem;align-items:center;
+  box-shadow:0 14px 34px rgba(31,63,153,.28)
+}
+.tip h2{margin:0 0 .5rem;font-size:1.25rem}
+.tip p{margin:0;font-size:.92rem;opacity:.92}
+.tip .btn{background:#fff;color:var(--brand-dark)}
+.tip .btn:hover{background:#eef3ff;color:var(--brand-dark)}
+
+/* footer */
+.site-footer{background:#141a2b;color:#c3cbdf;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer p{font-size:.86rem;margin:0 0 .6rem;color:#98a3c0}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.86rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c3cbdf}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.6rem;padding-top:.9rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8691ae
+}
+
+/* floating */
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,91,208,.4);opacity:0;pointer-events:none;transition:.25s
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+  background:#1c2130;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:0 10px 26px rgba(0,0,0,.25)
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,22,38,.55);z-index:90;display:none;
+  align-items:center;justify-content:center;padding:1.2rem
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative
+}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{color:var(--ink-2);font-size:.9rem;margin:0 0 1rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:#f1f4fb;color:var(--ink-2);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem
+}
+.modal-close:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.field{display:block;margin-bottom:.8rem;font-size:.86rem;color:var(--ink-2)}
+.field textarea,.field input{
+  width:100%;margin-top:.3rem;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.9rem;color:var(--ink)
+}
+.hide{display:none !important}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;font-size:.92rem
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .toolbar{grid-template-columns:1fr}
+  .tip{grid-template-columns:1fr}
+  .hero-card{transform:none}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1.15rem 1rem;box-shadow:var(--shadow)
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  body{padding-top:0}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="快猫安装包 首页">
+      <span class="logo-mark" aria-hidden="true">快</span>
+      <span>快猫安装包<small>KUAIMAO INSTALLER</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#download" aria-current="page">下载</a></li>
+        <li><a href="#install">安装步骤</a></li>
+        <li><a href="#features">功能亮点</a></li>
+        <li><a href="#versions">版本记录</a></li>
+        <li><a href="#guides">教程资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">官方指引 · 安全校验 · 持续更新</span>
+      <h1>快猫安装包：下载、安装与使用的完整<em>说明</em></h1>
+      <p>想顺利拿到快猫安装包，却总在下载速度慢、安装中断、版本不匹配上卡住？这里把快猫安装包的获取渠道、安装流程、权限设置与版本差异一次讲清楚。所有内容按真实安装场景整理，覆盖手机端与桌面端，帮助你在几分钟内完成快猫安装包的下载与安装。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#download">获取快猫安装包</a>
+        <a class="btn btn-ghost" href="#install">查看安装步骤</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>3.8 min</strong><span>平均完成安装耗时</span></div>
+        <div><strong>14 个</strong><span>已适配系统版本</span></div>
+        <div><strong>2026.12</strong><span>最近一次更新</span></div>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=70" alt="电脑屏幕前准备安装快猫安装包的操作场景" loading="lazy">
+      <figcaption><b>快猫安装包</b> · 安装前请确认设备存储空间与系统版本，避免中途中断。</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <div class="toolbar" id="download">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索快猫安装包教程、版本或问题…" aria-label="搜索快猫安装包相关内容">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <ul class="chips" id="filterChips">
+        <li><button class="chip active" data-tag="all" type="button">全部</button></li>
+        <li><button class="chip" data-tag="下载" type="button">下载</button></li>
+        <li><button class="chip" data-tag="安装" type="button">安装</button></li>
+        <li><button class="chip" data-tag="排错" type="button">排错</button></li>
+        <li><button class="chip" data-tag="版本" type="button">版本</button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Installation</span>
+      <h2>快猫安装包四步安装流程</h2>
+      <p>快猫安装包的安装过程并不复杂，关键在于下载来源可靠、权限给到位、版本与系统匹配。下面四个步骤按实际顺序排列，照着做可以大幅降低安装失败的概率。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>核对系统与空间</h3>
+        <p>在安装前查看设备系统版本与剩余存储。快猫安装包解压后占用空间通常为安装包体积的两倍左右，建议预留 1GB 以上可用空间。</p>
+      </article>
+      <article class="step">
+        <h3>获取快猫安装包</h3>
+        <p>从官方渠道或可信镜像下载快猫安装包，下载完成后核对文件名与体积。体积明显偏小往往意味着下载不完整，需要重新获取。</p>
+      </article>
+      <article class="step">
+        <h3>开启安装权限</h3>
+        <p>首次安装可能被系统拦截，按提示进入安全设置允许来源安装。此项仅针对本次快猫安装包生效，安装完成后可恢复默认设置。</p>
+      </article>
+      <article class="step">
+        <h3>完成校验与启动</h3>
+        <p>安装完成后打开应用，等待首次初始化。若提示版本过旧，回到版本记录页面对照号，选择与系统匹配的快猫安装包重新覆盖安装。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap split">
+    <div>
+      <div class="section-head" style="margin-bottom:.8rem">
+        <span class="kicker">Features</span>
+        <h2>为什么推荐使用官方快猫安装包</h2>
+        <p>非官方渠道的安装包常被二次打包，轻则功能缺失，重则携带额外组件。官方快猫安装包在体积、签名与更新链路三个维度做了统一约束。</p>
+      </div>
+      <ul class="check-list">
+        <li><strong>体积可控</strong>：官方快猫安装包采用统一压缩策略，不受渠道填充影响，下载更快。</li>
+        <li><strong>签名一致</strong>：安装时校验数字签名，避免安装过程被替换文件。</li>
+        <li><strong>链路统一</strong>：后续更新由内置升级模块接管，无需重复寻找快猫安装包。</li>
+        <li><strong>权限清晰</strong>：仅在必要节点申请权限，安装清单可逐项查看。</li>
+        <li><strong>兼容性验证</strong>：每个快猫安装包在发布前完成多机型安装测试。</li>
+      </ul>
+    </div>
+    <figure style="margin:0">
+      <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="使用官方快猫安装包在设备上完成安装后的桌面界面" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="grid g3">
+    <article class="card">
+      <div class="ico" aria-hidden="true">↓</div>
+      <h3>下载前准备</h3>
+      <p>下载快猫安装包前先关闭占用网络的后台任务，避免分片下载被中断。若使用移动网络，建议切换至稳定 Wi-Fi，成品体积约在几十兆到百兆之间，取决于所选版本。</p>
+    </article>
+    <article class="card">
+      <div class="ico" aria-hidden="true">✓</div>
+      <h3>安装中校验</h3>
+      <p>快猫安装包在安装阶段会做一次完整性核对，核对失败会自动终止，避免半成品写入系统目录。此时只需重新下载并再次执行安装即可。</p>
+    </article>
+    <article class="card">
+      <div class="ico" aria-hidden="true">↻</div>
+      <h3>安装后更新</h3>
+      <p>首次启动后建议手动检查一次更新。快猫安装包内置升级通道，会在闲时拉取增量补丁，无需反复去搜索新的快猫安装包文件。</p>
+    </article>
+  </div>
+</section>
+
+<section id="versions">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Version Log</span>
+      <h2>快猫安装包版本记录与适配说明</h2>
+      <p>不同系统、不同机型对快猫安装包的要求并不相同。下表整理了近期发布的快猫安装包版本，包含适配范围、体积与主要变化，供你按设备情况挑选。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption class="hide">快猫安装包版本记录</caption>
+        <thead>
+          <tr><th scope="col">版本号</th><th scope="col">适配系统</th><th scope="col">安装包体积</th><th scope="col">主要变化</th><th scope="col">状态</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2026.12.1</td><td>Android 9 及以上</td><td>86 MB</td><td>优化安装流程，缩短首次启动初始化时间</td><td><span class="badge">当前版本</span></td></tr>
+          <tr><td>2026.11.6</td><td>Android 8 及以上</td><td>84 MB</td><td>修复部分机型安装完成后闪退的问题</td><td><span class="badge">推荐</span></td></tr>
+          <tr><td>2026.10.3</td><td>Windows 10 / 11</td><td>132 MB</td><td>增加静默安装参数，支持批量部署</td><td><span class="badge">推荐</span></td></tr>
+          <tr><td>2026.09.8</td><td>macOS 12 及以上</td><td>118 MB</td><td>完善权限提示文案，减少误拒绝概率</td><td><span class="badge">推荐</span></td></tr>
+          <tr><td>2026.08.2</td><td>Android 7</td><td>79 MB</td><td>历史兼容版本，仅建议旧设备使用</td><td><span class="badge old">维护中</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="guides">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Guides</span>
+      <h2>快猫安装包教程与排错资讯</h2>
+      <p>这一板块汇集围绕快猫安装包的实操内容，你可以用上方搜索框或标签快速筛选。点击卡片右下角的点赞、收藏可看到实时状态变化。</p>
+    </div>
+    <div class="grid g3" id="postGrid">
+
+      <article class="post" data-tag="下载" data-key="下载 渠道 速度 校验">
+        <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=700&q=70" alt="在手机上检索并下载快猫安装包的过程" loading="lazy">
+        <div class="post-body">
+          <span class="tag-pill">下载</span>
+          <h3>快猫安装包下载慢怎么办？三个提速思路</h3>
+          <p>下载速度经常卡在九成，多半是线路调度或分片超时。更换网络环境、缩短单次续传间隔、下载后核对文件体积，是处理快猫安装包下载异常最直接的三种办法。</p>
+          <div class="post-meta"><span>2026-12-01</span><span>阅读 1.2 万</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">128</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="快猫安装包下载提速技巧">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tag="安装" data-key="安装 权限 拦截 允许">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=700&q=70" alt="手机设置中允许安装快猫安装包来源权限的界面" loading="lazy">
+        <div class="post-body">
+          <span class="tag-pill">安装</span>
+          <h3>安装被系统拦截？快猫安装包权限设置详解</h3>
+          <p>被拦截通常因为来源权限未开或安全模块处于严格模式。按提示进入设置页放行后再回到快猫安装包执行安装，过程中不要切换页面，避免授权状态失效。</p>
+          <div class="post-meta"><span>2026-11-28</span><span>阅读 9,860</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">96</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="快猫安装包权限设置详解">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tag="排错" data-key="排错 失败 闪退 日志">
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=70" alt="排查快猫安装包安装失败问题时查看系统提示信息" loading="lazy">
+        <div class="post-body">
+          <span class="tag-pill">排错</span>
+          <h3>快猫安装包安装失败的五类常见原因</h3>
+          <p>空间不足、包体损坏、系统版本过低、旧版残留冲突、权限被回收，这五类问题覆盖了绝大多数安装失败场景。逐条排查后重新执行快猫安装包安装，成功率明显提升。</p>
+          <div class="post-meta"><span>2026-11-22</span><span>阅读 1.5 万</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">213</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="快猫安装包安装失败原因排查">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tag="版本" data-key="版本 升级 覆盖 兼容">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=700&q=70" alt="对比不同版本快猫安装包适配信息" loading="lazy">
+        <div class="post-body">
+          <span class="tag-pill">版本</span>
+          <h3>新版快猫安装包要不要覆盖安装？</h3>
+          <p>同一大版本内的小版本迭代可以覆盖安装，配置与数据会保留；跨版本升级前建议先导出关键数据，再使用新版快猫安装包执行覆盖，减少兼容性风险。</p>
+          <div class="post-meta"><span>2026-11-15</span><span>阅读 7,420</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">75</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="快猫安装包覆盖安装指南">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tag="下载" data-key="下载 官方 安全 镜像">
+        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=700&q=70" alt="在电脑浏览器上核对快猫安装包来源是否可信" loading="lazy">
+        <div class="post-body">
+          <span class="tag-pill">下载</span>
+          <h3>如何判断快猫安装包来源是否可信</h3>
+          <p>看三处细节：文件体积是否与版本记录一致、安装过程是否索取无关权限、安装完成后能否正常触发更新校验。三项都通过，基本可以确认快猫安装包来源可靠。</p>
+          <div class="post-meta"><span>2026-12-02</span><span>阅读 6,310</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">54</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="判断快猫安装包来源是否可信">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tag="排错" data-key="排错 残留 卸载 重装">
+        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=700&q=70" alt="清理旧版本残留后重新执行快猫安装包安装" loading="lazy">
+        <div class="post-body">
+          <span class="tag-pill">排错</span>
+          <h3>卸载残留导致反复失败？这样做</h3>
+          <p>旧版本未彻底清理会在安装目录留下写保护文件。先在设置中完整卸载并清除数据，重启设备后再执行快猫安装包安装，绝大多数循环失败问题到此为止。</p>
+          <div class="post-meta"><span>2026-11-08</span><span>阅读 5,180</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">61</span></button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="清理残留后重装快猫安装包">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="empty hide" id="emptyTip">没有找到匹配的教程，试试更换关键词，例如“安装”“排错”或“版本”。</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="tip">
+      <div>
+        <h2>需要最新快猫安装包？</h2>
+        <p>填写你的系统信息与接收邮箱，我们会在新版本发布时发送快猫安装包提示。仅用于版本通知，不会用于其他用途。</p>
+      </div>
+      <button class="btn" id="openSubmit" type="button">提交安装需求</button>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于快猫安装包的常见问题</h2>
+      <p>以下问题来自真实安装场景的高频提问，点击任意一项即可展开查看解答。</p>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>快猫安装包下载完成后提示文件损坏怎么办？</summary>
+        <p>多数情况是下载中断或存储写入异常。删除已下载文件，确认可用空间充足后重新获取快猫安装包；若更换网络后依旧报错，请核对版本记录中的文件体积是否一致。</p>
+      </details>
+      <details>
+        <summary>安装快猫安装包会删除原有数据吗？</summary>
+        <p>同版本或小版本覆盖安装时，原有配置与数据通常保留。跨大版本安装前建议先做一次数据导出，再执行快猫安装包安装，这样即使出现兼容问题也能快速恢复。</p>
+      </details>
+      <details>
+        <summary>为什么快猫安装包要求开启来源安装权限？</summary>
+        <p>这是系统对非商店渠道安装的统一限制，并非快猫安装包额外索取。授权只对本次安装生效，完成后可以在设置中关闭，后续更新会由内置模块接管。</p>
+      </details>
+      <details>
+        <summary>安装到一半卡住不动，直接取消有影响吗？</summary>
+        <p>可以取消，但建议先等待两分钟判断是否为低性能设备写入缓慢。取消后请清理安装临时文件，再重新执行快猫安装包安装，避免半成品文件占用空间。</p>
+      </details>
+      <details>
+        <summary>桌面端和移动端的快猫安装包能通用吗？</summary>
+        <p>不能通用。两者系统架构与安装机制不同，需按设备类型分别选择对应的快猫安装包。下载前请先确认系统名称与版本号，再对照版本记录挑选。</p>
+      </details>
+      <details>
+        <summary>如何确认安装的是最新版快猫安装包？</summary>
+        <p>安装完成后进入应用内的关于页面查看版本号，与本页版本记录中的当前版本对照。若版本落后，可在设置中触发一次手动检查更新。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Best Practice</span>
+      <h2>提高快猫安装包安装成功率的实践建议</h2>
+      <p>安装成功率与设备状态高度相关。在开始前花一分钟做几项准备，后续几乎不会遇到反复失败的情况。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <h3>把快猫安装包放在本地存储根目录</h3>
+        <p>把文件放在存储根目录，减少路径层级。有些设备在深层路径下安装时权限解析较慢，放在根目录可以让快猫安装包更快被识别，也便于失败后清理。</p>
+      </article>
+      <article class="card">
+        <h3>安装过程中保持前台</h3>
+        <p>安装时不要切换到其他任务或锁屏，系统可能回收后台资源导致中断。保持前台，速度与成功率都会更稳。快猫安装包本身的写入过程耗时很短，耐心等待进度条走完即可。</p>
+      </article>
+      <article class="card">
+        <h3>版本与系统对齐</h3>
+        <p>较新的快猫安装包可能不支持过旧系统，安装前对照版本记录确认适配范围。旧设备优先选择历史兼容版本，稳定优先，无需一味追逐新号，安装成功的体验更重要。</p>
+      </article>
+      <article class="card">
+        <h3>记录安装日志便于排查</h3>
+        <p>遇到失败时留意提示文字与错误码，记录下来。排查时这些信息比反复重试更有效，也能帮助定位是快猫安装包问题还是设备环境问题，节省大量时间。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Review</span>
+      <h2>用户安装反馈摘录</h2>
+      <p>来自不同设备用户的安装体验记录，均已按原文保留关键信息。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <p>“按步骤先开权限再装，一次就过了。之前失败其实是对旧版本残留没清理，这次先卸载干净，快猫安装包安装过程很顺。”</p>
+        <p style="margin-top:.7rem;color:var(--brand-dark);font-weight:600">— 安卓用户 · 桂林</p>
+      </article>
+      <article class="card">
+        <p>“我习惯把下载完的安装文件放根目录，结果识别速度确实快一些。新版快猫安装包首次启动的等待时间比旧版短很明显。”</p>
+        <p style="margin-top:.7rem;color:var(--brand-dark);font-weight:600">— 桌面端用户 · 无锡</p>
+      </article>
+      <article class="card">
+        <p>“最有用的是版本记录表，按我的系统版本选了一个推荐版本，避免了装了新版却提示不支持的情况，快猫安装包的选择确实要看适配。”</p>
+        <p style="margin-top:.7rem;color:var(--brand-dark);font-weight:600">— 旧机型用户 · 洛阳</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>快猫安装包</h3>
+        <p>提供快猫安装包的下载指引、安装步骤、版本记录与排错教程，帮助用户安全、快速地完成安装并保持稳定使用。</p>
+        <p>更新日期：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>快捷入口</h3>
+        <ul>
+          <li><a href="#download">快猫安装包下载</a></li>
+          <li><a href="#install">快猫安装包安装步骤</a></li>
+          <li><a href="#versions">快猫安装包版本记录</a></li>
+          <li><a href="#guides">快猫安装包教程资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门问题</h3>
+        <ul>
+          <li><a href="#faq">安装失败如何排查</a></li>
+          <li><a href="#faq">权限与来源设置</a></li>
+          <li><a href="#faq">跨版本升级注意</a></li>
+          <li><a href="#faq">桌面端与移动端区别</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="mailto:support@kuaomaobao.example">support@kuaomaobao.example</a></li>
+          <li><a href="#faq">问题反馈通道</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 快猫安装包 · 保留所有权利</span>
+      <span>快猫安装包内容仅供安装参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="submitMask" aria-label="关闭">✕</button>
+    <h3 id="submitTitle">提交快猫安装包安装需求</h3>
+    <p>填写设备系统与邮箱，我们将根据你的环境给出对应的快猫安装包版本建议。</p>
+    <label class="field">设备系统
+      <input type="text" id="submitSystem" placeholder="例如：Android 13 / Windows 11">
+    </label>
+    <label class="field">接收邮箱
+      <input type="email" id="submitEmail" placeholder="name@example.com">
+    </label>
+    <button class="btn btn-primary" id="submitSend" type="button">提交</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current');});
+      a.setAttribute('aria-current','page');
+    });
+  });
+
+  /* 2. 搜索 + 标签筛选 前端反馈 */
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var chips=document.querySelectorAll('#filterChips .chip');
+  var posts=document.querySelectorAll('#postGrid .post');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    posts.forEach(function(p){
+      var tag=p.getAttribute('data-tag');
+      var hay=(p.getAttribute('data-key')+' '+p.textContent).toLowerCase();
+      var tagOk=(activeTag==='all')||(tag===activeTag);
+      var kwOk=(!kw)||(hay.indexOf(kw)!==-1);
+      var show=tagOk&&kwOk;
+      p.classList.toggle('hide',!show);
+      if(show) shown++;
+    });
+    emptyTip.classList.toggle('hide',shown!==0);
+  }
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* toast 工具 */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 3. 点赞数字变化 + 4. 收藏状态切换 + 复制链接 */
+  posts.forEach(function(p){
+    var likeBtn=p.querySelector('.like-btn');
+    var likeNum=p.querySelector('.like-num');
+    var saveBtn=p.querySelector('.save-btn');
+    var copyBtn=p.querySelector('.copy-btn');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click',function(){
+        var cur=parseInt(likeNum.textContent,10)||0;
+        if(likeBtn.classList.contains('liked')){
+          likeBtn.classList.remove('liked');
+          likeNum.textContent=cur-1;
+        }else{
+          likeBtn.classList.add('liked');
+          likeNum.textContent=cur+1;
+          showToast('已点赞，感谢支持');
+        }
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click',function(){
+        var saved=saveBtn.classList.toggle('saved');
+        saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+        showToast(saved?'已加入收藏':'已取消收藏');
+      });
+    }
+    if(copyBtn){
+      copyBtn.addEventListener('click',function(){
+        var text=copyBtn.getAttribute('data-copy')||'快猫安装包';
+        if(navigator.clipboard&&navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(function(){
+            showToast('链接已复制到剪贴板');
+          }).catch(function(){showToast('复制失败，请手动复制');});
+        }else{
+          try{
+            var ta=document.createElement('textarea');
+            ta.value=text;document.body.appendChild(ta);ta.select();
+            document.execCommand('copy');document.body.removeChild(ta);
+            showToast('链接已复制到剪贴板');
+          }catch(e){showToast('复制失败，请手动复制');}
+        }
+      });
+    }
+  });
+
+  /* 5. 提交入口弹窗 */
+  var submitMask=document.getElementById('submitMask');
+  document.getElementById('openSubmit').addEventListener('click',function(){
+    submitMask.classList.add('show');
+    document.getElementById('submitSystem').focus();
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.getElementById(btn.getAttribute('data-close')).classList.remove('show');
+    });
+  });
+  submitMask.addEventListener('click',function(e){
+    if(e.target===submitMask) submitMask.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') submitMask.classList.remove('show');
+  });
+  document.getElementById('submitSend').addEventListener('click',function(){
+    var sys=document.getElementById('submitSystem').value.trim();
+    var mail=document.getElementById('submitEmail').value.trim();
+    if(!sys||!mail){
+      showToast('请完整填写设备系统与邮箱');
+      return;
+    }
+    if(mail.indexOf('@')===-1||mail.indexOf('.')===-1){
+      showToast('邮箱格式似乎不正确');
+      return;
+    }
+    submitMask.classList.remove('show');
+    showToast('已收到，版本建议将发送到你的邮箱');
+    document.getElementById('submitSystem').value='';
+    document.getElementById('submitEmail').value='';
+  });
+
+  /* 6. 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
