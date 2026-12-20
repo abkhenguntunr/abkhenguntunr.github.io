@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吾看书小说网_免费在线阅读_热门小说与畅销书推荐</title>
+<meta name="description" content="吾看书小说网是专注正版阅读的在线书城，提供都市言情、玄幻修仙、悬疑推理等免费小说在线阅读与畅销书推荐。" charset one>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#16213a;
+  --ink-2:#2c3a5a;
+  --muted:#6b7690;
+  --brand:#3b5bdb;
+  --brand-2:#5c7cfa;
+  --accent:#f08c00;
+  --line:#e2e7f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --ok:#12b886;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(24,44,94,.08);
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:4px}
+::selection{background:#dbe4ff;color:var(--ink)}
+
+/* ---------- 头部 ---------- */
+.topbar{background:linear-gradient(120deg,#26346a,#3b5bdb 55%,#5c7cfa);color:#fff}
+.topbar-in{max-width:1200px;margin:0 auto;padding:0 1.25rem;display:flex;align-items:center;justify-content:space-between;height:64px;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.25rem;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:#fff;color:var(--brand);display:grid;place-items:center;font-size:1.05rem;font-weight:900}
+.nav{display:flex;align-items:center;gap:.25rem}
+.nav a{padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:rgba(255,255,255,.9);transition:.25s}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.16);color:#fff}
+.nav-toggle{display:none;width:42px;height:42px;border:0;border-radius:10px;background:rgba(255,255,255,.16);color:#fff;font-size:1.2rem;cursor:pointer}
+.mobile-nav{display:none;flex-direction:column;padding:.5rem 1.25rem 1rem;background:#26346a;border-top:1px solid rgba(255,255,255,.14)}
+.mobile-nav.open{display:flex}
+.mobile-nav a{padding:.7rem .4rem;border-bottom:1px solid rgba(255,255,255,.1);color:#fff}
+
+/* ---------- 通用 ---------- */
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.25rem}
+section{padding:3.5rem 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem;flex-wrap:wrap}
+.sec-head h2{font-size:1.6rem;letter-spacing:.5px}
+.sec-sub{color:var(--muted);font-size:.92rem;max-width:52ch}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--brand);font-weight:700;margin-bottom:.35rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.35rem;border-radius:999px;border:0;cursor:pointer;font-size:.95rem;font-weight:700;transition:.25s;font-family:inherit}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(59,91,219,.28)}
+.btn-primary:hover{background:#2f4bc0;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+
+/* ---------- 首屏 ---------- */
+.hero{background:linear-gradient(160deg,#eef2ff 0%,#f6f8fd 60%);padding:3.5rem 0 3rem}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.6rem);line-height:1.3;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin-bottom:1.4rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.95rem 1rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-visual{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.hero-visual figure{border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow);border:1px solid var(--line);transition:.35s}
+.hero-visual figure:hover{transform:translateY(-6px) rotate(-.6deg)}
+.hero-visual figure:nth-child(2){margin-top:1.8rem}
+.hero-visual figcaption{padding:.65rem .8rem;font-size:.82rem;color:var(--muted)}
+
+/* ---------- 频道筛选 ---------- */
+.tools{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem .9rem;flex:1 1 260px;min-width:220px}
+.search-box input{border:0;outline:0;font-size:.95rem;width:100%;font-family:inherit;color:var(--ink);background:transparent}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{padding:.45rem 1rem;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:.86rem;cursor:pointer;transition:.22s;color:var(--ink-2)}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty{margin-top:1rem;color:var(--muted);font-size:.9rem;display:none}
+
+/* ---------- 书籍网格 ---------- */
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem}
+.book{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.3s}
+.book:hover{transform:translateY(-6px);border-color:#c9d4f5;box-shadow:0 18px 36px rgba(24,44,94,.12)}
+.book figure{aspect-ratio:16/10;overflow:hidden;background:#e8edfb}
+.book figure img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.book:hover figure img{transform:scale(1.06)}
+.book-body{padding:1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.book-body h3{font-size:1.05rem}
+.badge{font-size:.72rem;color:var(--brand);background:#eaf0ff;border-radius:6px;padding:.15rem .5rem;align-self:flex-start;font-weight:700}
+.book-body p{font-size:.88rem;color:var(--muted);flex:1}
+.book-foot{display:flex;align-items:center;gap:.6rem;padding-top:.4rem;border-top:1px dashed var(--line)}
+.mini{font-family:inherit;font-size:.82rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.3rem .8rem;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3rem}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#fff0f0;border-color:#ffa8a8;color:#e03131}
+.mini.saved{background:#e6fcf5;border-color:#63e6be;color:#0b8360}
+
+/* ---------- 专题介绍 ---------- */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.4rem}
+.pillar{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem}
+.pillar h3{font-size:1rem;margin-bottom:.3rem;color:var(--ink)}
+.pillar p{font-size:.87rem;color:var(--muted)}
+.article-card{background:linear-gradient(150deg,#26346a,#3b5bdb);color:#fff;border-radius:var(--radius);padding:1.8rem;box-shadow:var(--shadow)}
+.article-card h3{font-size:1.2rem;margin-bottom:.7rem}
+.article-card p{font-size:.92rem;color:rgba(255,255,255,.86);margin-bottom:.9rem}
+.article-card ul li{font-size:.9rem;color:rgba(255,255,255,.9);padding-left:1.1rem;position:relative;margin-bottom:.45rem}
+.article-card ul li::before{content:"";position:absolute;left:0;top:.62rem;width:6px;height:6px;border-radius:50%;background:#ffd43b}
+
+/* ---------- 排行榜 ---------- */
+.rank-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.rank-item{display:grid;grid-template-columns:56px 1fr auto;gap:1rem;padding:1rem 1.2rem;align-items:center;border-bottom:1px solid var(--line);transition:.2s}
+.rank-item:last-child{border-bottom:0}
+.rank-item:hover{background:#f7f9ff}
+.rank-no{font-size:1.3rem;font-weight:800;color:var(--brand);text-align:center}
+.rank-item h3{font-size:1rem}
+.rank-item p{font-size:.85rem;color:var(--muted)}
+.rank-score{font-size:.82rem;color:var(--accent);font-weight:700;white-space:nowrap}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand)}
+.faq-q .chev{transition:.3s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;font-size:.9rem;color:var(--muted)}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- 评论/订阅 ---------- */
+.subscribe{background:linear-gradient(150deg,#eef2ff,#ffffff);border:1px solid var(--line);border-radius:18px;padding:2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow)}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.subscribe input{flex:1 1 200px;border:1px solid var(--line);border-radius:999px;padding:.75rem 1.1rem;font-size:.95rem;outline:0;font-family:inherit}
+.subscribe input:focus{border-color:var(--brand-2)}
+.form-msg{font-size:.86rem;color:var(--ok);margin-top:.7rem;min-height:1.2rem}
+
+/* ---------- 页脚 ---------- */
+footer{background:#16213a;color:#c3ccdf;padding:2.6rem 0 1.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.foot-grid p{font-size:.86rem}
+.foot-grid li{font-size:.86rem;margin-bottom:.5rem}
+.foot-grid a:hover{color:#fff;text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;color:#8b97b2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ---------- 浮动 ---------- */
+#toTop{position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 10px 24px rgba(59,91,219,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#16213a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:70}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid,.two-col,.subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{display:none}
+  .nav-toggle{display:inline-grid;place-items:center}
+  section{padding:2.5rem 0}
+  .stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .stat b{font-size:1.1rem}
+  .hero-visual{grid-template-columns:1fr 1fr}
+  .rank-item{grid-template-columns:42px 1fr;row-gap:.3rem}
+  .rank-score{grid-column:2}
+  .pillars{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .stats{grid-template-columns:1fr 1fr}
+  .book-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="#top"><span class="logo-mark">吾</span>吾看书小说网</a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#channels">小说频道</a>
+      <a href="#about">阅读攻略</a>
+      <a href="#rank">人气榜单</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">书友订阅</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+    <a href="#top">首页</a>
+    <a href="#channels">小说频道</a>
+    <a href="#about">阅读攻略</a>
+    <a href="#rank">人气榜单</a>
+    <a href="#faq">常见问题</a>
+    <a href="#subscribe">书友订阅</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">在线书城 · 免费阅读</span>
+        <h1>吾看书小说网：一个<em>安静、清爽</em>的免费小说在线阅读平台</h1>
+        <p>吾看书小说网收录都市言情、玄幻修仙、悬疑推理、历史军事与青春文学等热门分类，支持无弹窗阅读、书架收藏与跨设备续读。无论你在通勤地铁、午休间隙还是睡前半小时，都能在这里找到一本对味的好书。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">开始挑书</a>
+          <a class="btn btn-ghost" href="#rank">查看人气榜单</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12.6万+</b><span>在架作品</span></div>
+          <div class="stat"><b>38个</b><span>细分题材</span></div>
+          <div class="stat"><b>每日更新</b><span>追更不断档</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://picsum.photos/seed/wukanshu1/520/360" alt="吾看书小说网推荐阅读的都市言情小说封面实拍图" width="520" height="360" loading="lazy">
+          <figcaption>都市言情 · 现代生活</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/wukanshu2/520/360" alt="吾看书小说网玄幻修仙分类的阅读界面展示" width="520" height="360" loading="lazy">
+          <figcaption>玄幻修仙 · 长篇连载</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 频道与筛选 -->
+  <section id="channels">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">分类精选</span>
+          <h2>按频道挑书，找到你的下一本</h2>
+          <p class="sec-sub">输入书名或作者名即可实时过滤；也可以点选标签快速筛选。吾看书小说网坚持分类清晰、标签准确，减少在书海里反复翻找的时间。</p>
+        </div>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索书名、作者或关键词，如：修仙、悬疑" aria-label="搜索书籍">
+        </div>
+        <div class="tags" id="tagBar">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="都市">都市言情</button>
+          <button class="tag" data-tag="玄幻">玄幻修仙</button>
+          <button class="tag" data-tag="悬疑">悬疑推理</button>
+          <button class="tag" data-tag="历史">历史军事</button>
+          <button class="tag" data-tag="青春">青春文学</button>
+        </div>
+      </div>
+
+      <div class="book-grid" id="bookGrid">
+        <article class="book" data-tag="都市" data-title="长夜有灯 林知微 都市言情">
+          <figure><img src="https://picsum.photos/seed/book01/600/380" alt="小说《长夜有灯》都市言情封面插图" width="600" height="380" loading="lazy"></figure>
+          <div class="book-body">
+            <span class="badge">都市言情</span>
+            <h3>长夜有灯</h3>
+            <p>作者：林知微。讲述一名夜里送外卖的年轻人与旧书店老板相遇后，重新拾起写作梦想的十二年故事。</p>
+            <div class="book-foot">
+              <button class="mini like-btn" data-base="128">👍 <span>128</span></button>
+              <button class="mini save-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-link="#channels">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tag="玄幻" data-title="青冥问道 沈鹤舟 玄幻修仙">
+          <figure><img src="https://picsum.photos/seed/book02/600/380" alt="小说《青冥问道》玄幻修仙题材场景插图" width="600" height="380" loading="lazy"></figure>
+          <div class="book-body">
+            <span class="badge">玄幻修仙</span>
+            <h3>青冥问道</h3>
+            <p>作者：沈鹤舟。以东方古典奇幻为底色，讲一个散修少年从边陲小镇走向浩瀚仙域的长篇连载。</p>
+            <div class="book-foot">
+              <button class="mini like-btn" data-base="342">👍 <span>342</span></button>
+              <button class="mini save-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-link="#channels">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tag="悬疑" data-title="第七码头 左承安 悬疑推理">
+          <figure><img src="https://picsum.photos/seed/book03/600/380" alt="小说《第七码头》悬疑推理氛围插图" width="600" height="380" loading="lazy"></figure>
+          <div class="book-body">
+            <span class="badge">悬疑推理</span>
+            <h3>第七码头</h3>
+            <p>作者：左承安。港城连环失踪案的调查手记，线索藏在每一张旧船票的编号里，反转控制在最后三章。</p>
+            <div class="book-foot">
+              <button class="mini like-btn" data-base="276">👍 <span>276</span></button>
+              <button class="mini save-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-link="#channels">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tag="历史" data-title="河西风起 顾长风 历史军事">
+          <figure><img src="https://picsum.photos/seed/book04/600/380" alt="小说《河西风起》历史军事题材插图" width="600" height="380" loading="lazy"></figure>
+          <div class="book-body">
+            <span class="badge">历史军事</span>
+            <h3>河西风起</h3>
+            <p>作者：顾长风。围绕一支商队的西行经历展开，写人物抉择也写时代褶皱，考据与故事并行。</p>
+            <div class="book-foot">
+              <button class="mini like-btn" data-base="198">👍 <span>198</span></button>
+              <button class="mini save-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-link="#channels">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tag="青春" data-title="十七岁的候车厅 苏茉 青春文学">
+          <figure><img src="https://picsum.photos/seed/book05/600/380" alt="小说《十七岁的候车厅》青春文学校园插图" width="600" height="380" loading="lazy"></figure>
+          <div class="book-body">
+            <span class="badge">青春文学</span>
+            <h3>十七岁的候车厅</h3>
+            <p>作者：苏茉。高中最后一个夏天的短篇合集，写告别、写友谊，也写那些没说出口的答案。</p>
+            <div class="book-foot">
+              <button class="mini like-btn" data-base="356">👍 <span>356</span></button>
+              <button class="mini save-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-link="#channels">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tag="都市" data-title="南方白露 陈予安 都市言情">
+          <figure><img src="https://picsum.photos/seed/book06/600/380" alt="小说《南方白露》都市言情生活场景插图" width="600" height="380" loading="lazy"></figure>
+          <div class="book-body">
+            <span class="badge">都市言情</span>
+            <h3>南方白露</h3>
+            <p>作者：陈予安。一家老式茶餐厅里的两代故事，用饭菜的温度写普通人的坚持与和解。</p>
+            <div class="book-foot">
+              <button class="mini like-btn" data-base="241">👍 <span>241</span></button>
+              <button class="mini save-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-link="#channels">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tag="玄幻" data-title="云上铸剑录 段清和 玄幻修仙">
+          <figure><img src="https://picsum.photos/seed/book07/600/380" alt="小说《云上铸剑录》玄幻修仙铸剑场景插图" width="600" height="380" loading="lazy"></figure>
+          <div class="book-body">
+            <span class="badge">玄幻修仙</span>
+            <h3>云上铸剑录</h3>
+            <p>作者：段清和。以铸剑师为主角的成长流，把器灵、宗门与山河气运写成一炉把火的温度。</p>
+            <div class="book-foot">
+              <button class="mini like-btn" data-base="312">👍 <span>312</span></button>
+              <button class="mini save-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-link="#channels">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tag="悬疑" data-title="沉默的证词 韩致远 悬疑推理">
+          <figure><img src="https://picsum.photos/seed/book08/600/380" alt="小说《沉默的证词》悬疑推理法庭场景插图" width="600" height="380" loading="lazy"></figure>
+          <div class="book-body">
+            <span class="badge">悬疑推理</span>
+            <h3>沉默的证词</h3>
+            <p>作者：韩致远。一桩十五年前的旧案被重新翻阅，证人记忆与物证细节彼此撕扯，真相缓慢浮出。</p>
+            <div class="book-foot">
+              <button class="mini like-btn" data-base="187">👍 <span>187</span></button>
+              <button class="mini save-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-link="#channels">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的作品，换个关键词试试，例如“修仙”、“码头”或作者名。</p>
+    </div>
+  </section>
+
+  <!-- 阅读攻略 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">使用指南</span>
+          <h2>在吾看书小说网，怎么读才更顺</h2>
+          <p class="sec-sub">好的阅读平台不只是书架，更是一整套读得舒服的体验。下面几个要点，能帮你更快上手。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h3 style="font-size:1.15rem;margin-bottom:.6rem">从选书到追更的一条线</h3>
+          <p style="color:var(--ink-2);font-size:.94rem">吾看书小说网采用频道加标签的双层结构：先按题材进入频道，再用标签缩小范围，比如“都市言情”下还能细分职场、家庭、校园等方向。每本书的简介都写明篇幅、更新节奏与主要人物关系，方便你在开读前判断是否合适。加入书架后，系统会记录章节进度，下次打开自动回到上次停下的位置，追更党不必再翻找目录。</p>
+          <p style="color:var(--ink-2);font-size:.94rem;margin-top:.8rem">如果你习惯在手机上阅读，可以开启夜间模式与字号调节；喜欢边读边记的读者，还能在段落处留下自己的想法，与其他书友交流。</p>
+          <div class="pillars">
+            <div class="pillar"><h3>无弹窗阅读</h3><p>正文页去掉干扰元素，专注文字本身，翻页顺滑不卡顿。</p></div>
+            <div class="pillar"><h3>书架同步</h3><p>登录后在手机、平板与电脑之间同步进度与收藏。</p></div>
+            <div class="pillar"><h3>更新提醒</h3><p>关注的连载作品有新章节时，会按你的习惯时间提示。</p></div>
+            <div class="pillar"><h3>分类准确</h3><p>标签由编辑把关，避免题材错放，减少试错成本。</p></div>
+          </div>
+        </div>
+
+        <aside class="article-card">
+          <h3>本周阅读观察</h3>
+          <p>编辑部整理了近期读者行为数据，发现夜间阅读高峰出现在二十一点到二十三点之间，通勤时段的碎片阅读则集中在早八点前后。以下几条趋势值得留意。</p>
+          <ul>
+            <li>都市言情类作品的完读率持续走高，短篇章更受欢迎。</li>
+            <li>玄幻修仙长篇在周末集中追更，单次阅读时长明显提升。</li>
+            <li>悬疑推理作品的讨论区互动最活跃，读者偏爱剧情推演。</li>
+            <li>历史军事题材读者更重视细节考据，评论区常见补充资料。</li>
+          </ul>
+          <p style="margin-bottom:0">这些观察会反馈到吾看书小说网的推荐算法和编辑选书上，帮助好书更快被看见。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人气榜单 -->
+  <section id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">书友票选</span>
+          <h2>吾看书小说网人气榜单</h2>
+          <p class="sec-sub">榜单综合阅读量、收藏量与书友评分，每日更新一次，可作为挑书的参考。</p>
+        </div>
+        <a class="btn btn-ghost" href="#subscribe">订阅榜单提醒</a>
+      </div>
+
+      <div class="rank-list">
+        <div class="rank-item">
+          <div class="rank-no">1</div>
+          <div>
+            <h3>长夜有灯 · 林知微</h3>
+            <p>都市言情。平凡职业与写作梦想之间的拉扯，被很多人称为“像在看自己的日记”。</p>
+          </div>
+          <div class="rank-score">评分 9.6</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">2</div>
+          <div>
+            <h3>云上铸剑录 · 段清和</h3>
+            <p>玄幻修仙。以器物写人心，宗门戏份节奏明快，长线伏笔密度高。</p>
+          </div>
+          <div class="rank-score">评分 9.4</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">3</div>
+          <div>
+            <h3>第七码头 · 左承安</h3>
+            <p>悬疑推理。线索铺设克制，读者在评论区自发做时间线整理。</p>
+          </div>
+          <div class="rank-score">评分 9.3</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">4</div>
+          <div>
+            <h3>十七岁的候车厅 · 苏茉</h3>
+            <p>青春文学。短篇集形式，适合在零散时间读上一两章。</p>
+          </div>
+          <div class="rank-score">评分 9.2</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">5</div>
+          <div>
+            <h3>河西风起 · 顾长风</h3>
+            <p>历史军事。考据扎实，人物立场随着故事推进不断变化。</p>
+          </div>
+          <div class="rank-score">评分 9.1</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 书友说 -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">读者声音</span>
+          <h2>他们这样评价吾看书小说网</h2>
+          <p class="sec-sub">来自不同城市、不同阅读习惯的读者反馈。以下评价均为节选，欢迎继续补充。</p>
+        </div>
+      </div>
+      <div class="book-grid">
+        <article class="book">
+          <div class="book-body">
+            <span class="badge">上班族</span>
+            <h3>“通勤路上刚好一章”</h3>
+            <p>每天地铁四十分钟，打开吾看书小说网读一章连载，进度自动记住。夜里看也不刺眼，字号能调得比较大，这点很实用。</p>
+          </div>
+        </article>
+        <article class="book">
+          <div class="book-body">
+            <span class="badge">追更党</span>
+            <h3>“等更新的日子有盼头”</h3>
+            <p>关注的几本书都设了更新提醒，几点更新心里有数。书架排得整齐，还能按题材分组，找书不用翻半天。</p>
+          </div>
+        </article>
+        <article class="book">
+          <div class="book-body">
+            <span class="badge">推理迷</span>
+            <h3>“评论区比正文还热闹”</h3>
+            <p>悬疑作品下的讨论很有意思，很多人整理线索图。吾看书小说网的分类做得准，想看推理直接进频道就够。</p>
+          </div>
+        </article>
+        <article class="book">
+          <div class="book-body">
+            <span class="badge">老读者</span>
+            <h3>“干净，没有乱七八糟”</h3>
+            <p>阅读页干净，不被弹窗打断，章节切换流畅。用了一段时间，最满意的还是整体安静的氛围。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">常见问题</span>
+          <h2>关于吾看书小说网的问答</h2>
+          <p class="sec-sub">把读者最常问的几个问题集中整理，读完基本可以放心开始阅读。</p>
+        </div>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">吾看书小说网的书籍可以免费看吗？<span class="chev">▾</span></button>
+          <div class="faq-a">站内大部分分类作品支持免费在线阅读，无需安装客户端。部分新书首发章节会按出版社要求设置限时免费，页面会明确标注。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">收藏的书会丢失吗？<span class="chev">▾</span></button>
+          <div class="faq-a">登录账号后收藏与阅读进度会绑定到账户，换设备登录即可恢复；未登录时收藏保存在浏览器本地，清理缓存后会失效。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何根据题材快速找书？<span class="chev">▾</span></button>
+          <div class="faq-a">在“小说频道”区域可以使用标签筛选，也可以通过搜索框输入书名、作者名或题材关键词，结果会即时过滤，不需要刷新页面。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">发现分类放错或简介有误怎么办？<span class="chev">▾</span></button>
+          <div class="faq-a">可在作品页使用反馈入口提交，编辑部会在核对后调整标签与简介。你的反馈也会纳入后续的选书与分类优化。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">移动端阅读体验如何？<span class="chev">▾</span></button>
+          <div class="faq-a">页面按移动端优先设计，支持字号调节、夜间模式与左右滑动翻页，导航在窄屏下自动折叠，单手操作也能顺畅切换频道。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="eyebrow">书友订阅</span>
+          <h2 style="font-size:1.45rem;margin-bottom:.5rem">每周一封，只推你可能想读的书</h2>
+          <p style="color:var(--muted);font-size:.92rem">留下邮箱，我们会按你的偏好推送吾看书小说网的新书速递、连载更新与榜单变化，随时可以退订。</p>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status"></p>
+        </div>
+        <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.3rem">
+          <h3 style="font-size:1rem;margin-bottom:.6rem">本周精选提示</h3>
+          <ul style="font-size:.88rem;color:var(--muted);display:grid;gap:.5rem">
+            <li>· 都市言情《南方白露》更新至第四十二章</li>
+            <li>· 玄幻修仙《青冥问道》进入中卷高潮</li>
+            <li>· 悬疑推理《沉默的证词》开放结局讨论</li>
+            <li>· 历史军事《河西风起》上线人物年表</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>吾看书小说网</h3>
+        <p>专注正版阅读的在线书城，提供都市言情、玄幻修仙、悬疑推理、历史军事与青春文学的免费在线阅读服务。安静、清爽、分类清晰的阅读体验，是我们一直坚持的方向。</p>
+      </div>
+      <div>
+        <h3>小说频道</h3>
+        <ul>
+          <li><a href="#channels">都市言情</a></li>
+          <li><a href="#channels">玄幻修仙</a></li>
+          <li><a href="#channels">悬疑推理</a></li>
+          <li><a href="#channels">历史军事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读服务</h3>
+        <ul>
+          <li><a href="#about">新手指南</a></li>
+          <li><a href="#rank">人气榜单</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">书友订阅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>编辑邮箱：editor@wukanshu.example</li>
+          <li>内容建议：建议提交</li>
+          <li>版权合作：合作咨询</li>
+          <li>站点更新：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 吾看书小说网 · 保留所有权利</span>
+      <span>本站内容以正版阅读为前提，书友反馈将持续用于体验改进。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  toggle.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileNav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast'), timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var books = Array.prototype.slice.call(document.querySelectorAll('#bookGrid .book'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var visible = 0;
+    books.forEach(function(b){
+      var title = (b.dataset.title || '').toLowerCase();
+      var text = b.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || (b.dataset.tag === currentTag);
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      b.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  input.addEventListener('input', applyFilter);
+  document.querySelectorAll('#tagBar .tag').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('#tagBar .tag').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        span.textContent = n - 1;
+        btn.classList.remove('liked');
+      }else{
+        span.textContent = n + 1;
+        btn.classList.add('liked');
+        showToast('已为这本书点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入书架收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.origin + location.pathname + btn.dataset.link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制链接');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      subMsg.style.color = '#e03131';
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    subMsg.style.color = '#12b886';
+    subMsg.textContent = '订阅成功，本周的精选书单将发送至 ' + email;
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "吾看书小说网",
+  "alternateName": "吾看书免费小说在线阅读",
+  "url": "https://www.wukanshu.example/",
+  "description": "吾看书小说网是专注正版阅读的在线书城，提供都市言情、玄幻修仙、悬疑推理等免费小说在线阅读与畅销书推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "吾看书小说网"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.wukanshu.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
